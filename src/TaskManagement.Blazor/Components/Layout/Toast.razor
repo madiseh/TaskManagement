@@ -1,0 +1,42 @@
+@implements IDisposable
+@inject ToastService ToastService
+
+@if (_visible)
+{
+    <div class="toast show position-fixed bottom-0 end-0 m-4 text-white @(_success ? "bg-success" : "bg-danger")"
+         role="alert">
+        <div class="d-flex">
+            <div class="toast-body">@_message</div>
+            <button class="btn-close btn-close-white me-2 m-auto"
+                    aria-label="Close"
+                    @onclick="Hide">
+            </button>
+        </div>
+    </div>
+}
+
+@code {
+    private string _message = string.Empty;
+    private bool _success;
+    private bool _visible;
+
+    protected override void OnInitialized()
+    {
+        ToastService.Changed += Show;
+    }
+
+    private void Show(string message, bool success)
+    {
+        _message = message;
+        _success = success;
+        _visible = true;
+        _ = InvokeAsync(StateHasChanged);
+    }
+
+    private void Hide() => _visible = false;
+
+    public void Dispose()
+    {
+        ToastService.Changed -= Show;
+    }
+}

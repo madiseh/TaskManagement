@@ -1,0 +1,60 @@
+<EditForm Model="Model" OnValidSubmit="HandleSubmit">
+    <DataAnnotationsValidator />
+    <ValidationSummary class="text-danger" />
+
+    @if (ServerErrors is not null)
+    {
+        @foreach (var error in ServerErrors.SelectMany(item => item.Value))
+        {
+            <div class="alert alert-danger py-2">@error</div>
+        }
+    }
+
+    <div class="mb-3">
+        <label class="form-label">Title</label>
+        <InputText class="form-control" @bind-Value="Model.Title" />
+        <ValidationMessage For="() => Model.Title" />
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Description</label>
+        <InputTextArea class="form-control" rows="5" @bind-Value="Model.Description" />
+    </div>
+
+    <div class="row">
+        <div class="col-md-6 mb-3">
+            <label class="form-label">Due date</label>
+            <InputDate class="form-control" @bind-Value="Model.DueDate" />
+        </div>
+        <div class="col-md-6 mb-3">
+            <label class="form-label">Priority</label>
+            <InputSelect class="form-select" @bind-Value="Model.Priority">
+                @foreach (var priority in Enum.GetValues<TaskPriority>())
+                {
+                    <option value="@priority">@priority</option>
+                }
+            </InputSelect>
+        </div>
+    </div>
+
+    <button class="btn btn-primary" disabled="@Busy">
+        @(Busy ? "Saving…" : "Save")
+    </button>
+    <a class="btn btn-outline-secondary ms-2" href="/tasks">Cancel</a>
+</EditForm>
+
+@code {
+    [Parameter, EditorRequired]
+    public TaskInputModel Model { get; set; } = default!;
+
+    [Parameter]
+    public Dictionary<string, string[]>? ServerErrors { get; set; }
+
+    [Parameter]
+    public bool Busy { get; set; }
+
+    [Parameter, EditorRequired]
+    public EventCallback OnSubmit { get; set; }
+
+    private Task HandleSubmit(EditContext _) => OnSubmit.InvokeAsync();
+}

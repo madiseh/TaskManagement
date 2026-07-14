@@ -1,0 +1,33 @@
+@page "/tasks/create"
+@rendermode Microsoft.AspNetCore.Components.Web.RenderMode.InteractiveServer
+@inject TaskApiClient Api
+@inject ToastService Toast
+@inject NavigationManager Navigation
+
+<PageTitle>Create task</PageTitle>
+<h1>Create task</h1>
+
+<TaskForm Model="_model" ServerErrors="_errors" Busy="_busy" OnSubmit="SaveAsync" />
+
+@code {
+    private readonly TaskInputModel _model = new();
+    private Dictionary<string, string[]>? _errors;
+    private bool _busy;
+
+    private async Task SaveAsync()
+    {
+        _busy = true;
+        var result = await Api.CreateAsync(_model);
+        _busy = false;
+
+        if (result.Succeeded)
+        {
+            Toast.Show("Task created.");
+            Navigation.NavigateTo("/tasks");
+            return;
+        }
+
+        _errors = result.ValidationErrors;
+        Toast.Show(result.Error ?? "Could not create task.", false);
+    }
+}

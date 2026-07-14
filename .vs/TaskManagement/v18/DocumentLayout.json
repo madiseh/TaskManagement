@@ -1,0 +1,280 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Project\\TaskManagemenet\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{33333333-3333-3333-3333-333333333333}|src\\TaskManagement.Persistence\\TaskManagement.Persistence.csproj|c:\\project\\taskmanagemenet\\src\\taskmanagement.persistence\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33333333-3333-3333-3333-333333333333}|src\\TaskManagement.Persistence\\TaskManagement.Persistence.csproj|solutionrelative:src\\taskmanagement.persistence\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33333333-3333-3333-3333-333333333333}|src\\TaskManagement.Persistence\\TaskManagement.Persistence.csproj|c:\\project\\taskmanagemenet\\src\\taskmanagement.persistence\\context\\taskmanagementdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33333333-3333-3333-3333-333333333333}|src\\TaskManagement.Persistence\\TaskManagement.Persistence.csproj|solutionrelative:src\\taskmanagement.persistence\\context\\taskmanagementdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{33333333-3333-3333-3333-333333333333}|src\\TaskManagement.Persistence\\TaskManagement.Persistence.csproj|c:\\project\\taskmanagemenet\\src\\taskmanagement.persistence\\configurations\\taskitemconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{33333333-3333-3333-3333-333333333333}|src\\TaskManagement.Persistence\\TaskManagement.Persistence.csproj|solutionrelative:src\\taskmanagement.persistence\\configurations\\taskitemconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55555555-5555-5555-5555-555555555555}|src\\TaskManagement.Blazor\\TaskManagement.Blazor.csproj|c:\\project\\taskmanagemenet\\src\\taskmanagement.blazor\\components\\pages\\tasks.razor||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{55555555-5555-5555-5555-555555555555}|src\\TaskManagement.Blazor\\TaskManagement.Blazor.csproj|solutionrelative:src\\taskmanagement.blazor\\components\\pages\\tasks.razor||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44444444-4444-4444-4444-444444444444}|src\\TaskManagement.API\\TaskManagement.API.csproj|c:\\project\\taskmanagemenet\\src\\taskmanagement.api\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44444444-4444-4444-4444-444444444444}|src\\TaskManagement.API\\TaskManagement.API.csproj|solutionrelative:src\\taskmanagement.api\\controllers\\taskscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44444444-4444-4444-4444-444444444444}|src\\TaskManagement.API\\TaskManagement.API.csproj|c:\\project\\taskmanagemenet\\src\\taskmanagement.api\\appsettings.json||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{44444444-4444-4444-4444-444444444444}|src\\TaskManagement.API\\TaskManagement.API.csproj|solutionrelative:src\\taskmanagement.api\\appsettings.json||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44444444-4444-4444-4444-444444444444}|src\\TaskManagement.API\\TaskManagement.API.csproj|c:\\project\\taskmanagemenet\\src\\taskmanagement.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44444444-4444-4444-4444-444444444444}|src\\TaskManagement.API\\TaskManagement.API.csproj|solutionrelative:src\\taskmanagement.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55555555-5555-5555-5555-555555555555}|src\\TaskManagement.Blazor\\TaskManagement.Blazor.csproj|c:\\project\\taskmanagemenet\\src\\taskmanagement.blazor\\appsettings.json||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{55555555-5555-5555-5555-555555555555}|src\\TaskManagement.Blazor\\TaskManagement.Blazor.csproj|solutionrelative:src\\taskmanagement.blazor\\appsettings.json||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55555555-5555-5555-5555-555555555555}|src\\TaskManagement.Blazor\\TaskManagement.Blazor.csproj|c:\\project\\taskmanagemenet\\src\\taskmanagement.blazor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55555555-5555-5555-5555-555555555555}|src\\TaskManagement.Blazor\\TaskManagement.Blazor.csproj|solutionrelative:src\\taskmanagement.blazor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55555555-5555-5555-5555-555555555555}|src\\TaskManagement.Blazor\\TaskManagement.Blazor.csproj|c:\\project\\taskmanagemenet\\src\\taskmanagement.blazor\\properties\\launchsettings.json||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{55555555-5555-5555-5555-555555555555}|src\\TaskManagement.Blazor\\TaskManagement.Blazor.csproj|solutionrelative:src\\taskmanagement.blazor\\properties\\launchsettings.json||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44444444-4444-4444-4444-444444444444}|src\\TaskManagement.API\\TaskManagement.API.csproj|c:\\project\\taskmanagemenet\\src\\taskmanagement.api\\properties\\launchsettings.json||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{44444444-4444-4444-4444-444444444444}|src\\TaskManagement.API\\TaskManagement.API.csproj|solutionrelative:src\\taskmanagement.api\\properties\\launchsettings.json||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55555555-5555-5555-5555-555555555555}|src\\TaskManagement.Blazor\\TaskManagement.Blazor.csproj|c:\\project\\taskmanagemenet\\src\\taskmanagement.blazor\\taskmanagement.blazor.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{55555555-5555-5555-5555-555555555555}|src\\TaskManagement.Blazor\\TaskManagement.Blazor.csproj|solutionrelative:src\\taskmanagement.blazor\\taskmanagement.blazor.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22222222-2222-2222-2222-222222222222}|src\\TaskManagement.Application\\TaskManagement.Application.csproj|c:\\project\\taskmanagemenet\\src\\taskmanagement.application\\taskmanagement.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{22222222-2222-2222-2222-222222222222}|src\\TaskManagement.Application\\TaskManagement.Application.csproj|solutionrelative:src\\taskmanagement.application\\taskmanagement.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55555555-5555-5555-5555-555555555555}|src\\TaskManagement.Blazor\\TaskManagement.Blazor.csproj|c:\\project\\taskmanagemenet\\src\\taskmanagement.blazor\\models\\taskmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55555555-5555-5555-5555-555555555555}|src\\TaskManagement.Blazor\\TaskManagement.Blazor.csproj|solutionrelative:src\\taskmanagement.blazor\\models\\taskmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55555555-5555-5555-5555-555555555555}|src\\TaskManagement.Blazor\\TaskManagement.Blazor.csproj|c:\\project\\taskmanagemenet\\src\\taskmanagement.blazor\\services\\taskapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55555555-5555-5555-5555-555555555555}|src\\TaskManagement.Blazor\\TaskManagement.Blazor.csproj|solutionrelative:src\\taskmanagement.blazor\\services\\taskapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{55555555-5555-5555-5555-555555555555}|src\\TaskManagement.Blazor\\TaskManagement.Blazor.csproj|c:\\project\\taskmanagemenet\\src\\taskmanagement.blazor\\services\\toastservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{55555555-5555-5555-5555-555555555555}|src\\TaskManagement.Blazor\\TaskManagement.Blazor.csproj|solutionrelative:src\\taskmanagement.blazor\\services\\toastservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\Project\\TaskManagemenet\\src\\TaskManagement.Persistence\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "src\\TaskManagement.Persistence\\DependencyInjection.cs",
+              "ToolTip": "C:\\Project\\TaskManagemenet\\src\\TaskManagement.Persistence\\DependencyInjection.cs",
+              "RelativeToolTip": "src\\TaskManagement.Persistence\\DependencyInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T09:53:43.301Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TaskManagementDbContext.cs",
+              "DocumentMoniker": "C:\\Project\\TaskManagemenet\\src\\TaskManagement.Persistence\\Context\\TaskManagementDbContext.cs",
+              "RelativeDocumentMoniker": "src\\TaskManagement.Persistence\\Context\\TaskManagementDbContext.cs",
+              "ToolTip": "C:\\Project\\TaskManagemenet\\src\\TaskManagement.Persistence\\Context\\TaskManagementDbContext.cs",
+              "RelativeToolTip": "src\\TaskManagement.Persistence\\Context\\TaskManagementDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T09:53:41.245Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TaskItemConfiguration.cs",
+              "DocumentMoniker": "C:\\Project\\TaskManagemenet\\src\\TaskManagement.Persistence\\Configurations\\TaskItemConfiguration.cs",
+              "RelativeDocumentMoniker": "src\\TaskManagement.Persistence\\Configurations\\TaskItemConfiguration.cs",
+              "ToolTip": "C:\\Project\\TaskManagemenet\\src\\TaskManagement.Persistence\\Configurations\\TaskItemConfiguration.cs",
+              "RelativeToolTip": "src\\TaskManagement.Persistence\\Configurations\\TaskItemConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T09:53:26.795Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Tasks.razor",
+              "DocumentMoniker": "C:\\Project\\TaskManagemenet\\src\\TaskManagement.Blazor\\Components\\Pages\\Tasks.razor",
+              "RelativeDocumentMoniker": "src\\TaskManagement.Blazor\\Components\\Pages\\Tasks.razor",
+              "ToolTip": "C:\\Project\\TaskManagemenet\\src\\TaskManagement.Blazor\\Components\\Pages\\Tasks.razor",
+              "RelativeToolTip": "src\\TaskManagement.Blazor\\Components\\Pages\\Tasks.razor",
+              "ViewState": "AgIAAJIAAAAAAAAAAAAIwLEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-07-14T09:47:36.565Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TasksController.cs",
+              "DocumentMoniker": "C:\\Project\\TaskManagemenet\\src\\TaskManagement.API\\Controllers\\TasksController.cs",
+              "RelativeDocumentMoniker": "src\\TaskManagement.API\\Controllers\\TasksController.cs",
+              "ToolTip": "C:\\Project\\TaskManagemenet\\src\\TaskManagement.API\\Controllers\\TasksController.cs",
+              "RelativeToolTip": "src\\TaskManagement.API\\Controllers\\TasksController.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAiwIoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T09:42:34.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Project\\TaskManagemenet\\src\\TaskManagement.Blazor\\Program.cs",
+              "RelativeDocumentMoniker": "src\\TaskManagement.Blazor\\Program.cs",
+              "ToolTip": "C:\\Project\\TaskManagemenet\\src\\TaskManagement.Blazor\\Program.cs",
+              "RelativeToolTip": "src\\TaskManagement.Blazor\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T09:38:17.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Project\\TaskManagemenet\\src\\TaskManagement.API\\Program.cs",
+              "RelativeDocumentMoniker": "src\\TaskManagement.API\\Program.cs",
+              "ToolTip": "C:\\Project\\TaskManagemenet\\src\\TaskManagement.API\\Program.cs",
+              "RelativeToolTip": "src\\TaskManagement.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T09:32:53.982Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Project\\TaskManagemenet\\src\\TaskManagement.Blazor\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "src\\TaskManagement.Blazor\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Project\\TaskManagemenet\\src\\TaskManagement.Blazor\\Properties\\launchSettings.json",
+              "RelativeToolTip": "src\\TaskManagement.Blazor\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-14T09:30:51.817Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Project\\TaskManagemenet\\src\\TaskManagement.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "src\\TaskManagement.API\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Project\\TaskManagemenet\\src\\TaskManagement.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "src\\TaskManagement.API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-14T09:30:48.386Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Project\\TaskManagemenet\\src\\TaskManagement.Blazor\\appsettings.json",
+              "RelativeDocumentMoniker": "src\\TaskManagement.Blazor\\appsettings.json",
+              "ToolTip": "C:\\Project\\TaskManagemenet\\src\\TaskManagement.Blazor\\appsettings.json",
+              "RelativeToolTip": "src\\TaskManagement.Blazor\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-14T09:29:05.504Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Project\\TaskManagemenet\\src\\TaskManagement.API\\appsettings.json",
+              "RelativeDocumentMoniker": "src\\TaskManagement.API\\appsettings.json",
+              "ToolTip": "C:\\Project\\TaskManagemenet\\src\\TaskManagement.API\\appsettings.json",
+              "RelativeToolTip": "src\\TaskManagement.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-14T09:28:19.701Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TaskManagement.Blazor.csproj",
+              "DocumentMoniker": "C:\\Project\\TaskManagemenet\\src\\TaskManagement.Blazor\\TaskManagement.Blazor.csproj",
+              "RelativeDocumentMoniker": "src\\TaskManagement.Blazor\\TaskManagement.Blazor.csproj",
+              "ToolTip": "C:\\Project\\TaskManagemenet\\src\\TaskManagement.Blazor\\TaskManagement.Blazor.csproj",
+              "RelativeToolTip": "src\\TaskManagement.Blazor\\TaskManagement.Blazor.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-07-14T09:16:06.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TaskModels.cs",
+              "DocumentMoniker": "C:\\Project\\TaskManagemenet\\src\\TaskManagement.Blazor\\Models\\TaskModels.cs",
+              "RelativeDocumentMoniker": "src\\TaskManagement.Blazor\\Models\\TaskModels.cs",
+              "ToolTip": "C:\\Project\\TaskManagemenet\\src\\TaskManagement.Blazor\\Models\\TaskModels.cs",
+              "RelativeToolTip": "src\\TaskManagement.Blazor\\Models\\TaskModels.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T09:07:12.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TaskManagement.Application.csproj",
+              "DocumentMoniker": "C:\\Project\\TaskManagemenet\\src\\TaskManagement.Application\\TaskManagement.Application.csproj",
+              "RelativeDocumentMoniker": "src\\TaskManagement.Application\\TaskManagement.Application.csproj",
+              "ToolTip": "C:\\Project\\TaskManagemenet\\src\\TaskManagement.Application\\TaskManagement.Application.csproj",
+              "RelativeToolTip": "src\\TaskManagement.Application\\TaskManagement.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-07-14T09:06:22.095Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "TaskApiClient.cs",
+              "DocumentMoniker": "C:\\Project\\TaskManagemenet\\src\\TaskManagement.Blazor\\Services\\TaskApiClient.cs",
+              "RelativeDocumentMoniker": "src\\TaskManagement.Blazor\\Services\\TaskApiClient.cs",
+              "ToolTip": "C:\\Project\\TaskManagemenet\\src\\TaskManagement.Blazor\\Services\\TaskApiClient.cs",
+              "RelativeToolTip": "src\\TaskManagement.Blazor\\Services\\TaskApiClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAACKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T09:05:43.406Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ToastService.cs",
+              "DocumentMoniker": "C:\\Project\\TaskManagemenet\\src\\TaskManagement.Blazor\\Services\\ToastService.cs",
+              "RelativeDocumentMoniker": "src\\TaskManagement.Blazor\\Services\\ToastService.cs",
+              "ToolTip": "C:\\Project\\TaskManagemenet\\src\\TaskManagement.Blazor\\Services\\ToastService.cs",
+              "RelativeToolTip": "src\\TaskManagement.Blazor\\Services\\ToastService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T09:05:42.275Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+@page "/"
+@rendermode Microsoft.AspNetCore.Components.Web.RenderMode.InteractiveServer
+@inject TaskApiClient Api
+
+<PageTitle>Dashboard</PageTitle>
+<h1>Dashboard</h1>
+
+@if (_tasks is null)
+{
+    <Loading />
+}
+else
+{
+    <div class="row g-3">
+        <div class="col-md-4">
+            <div class="card shadow-sm border-0">
+                <div class="card-body">
+                    <h6>All tasks</h6>
+                    <div class="display-5">@_tasks.Count</div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card shadow-sm border-0">
+                <div class="card-body">
+                    <h6>Pending</h6>
+                    <div class="display-5 text-warning">@_tasks.Count(task => !task.IsCompleted)</div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card shadow-sm border-0">
+                <div class="card-body">
+                    <h6>Completed</h6>
+                    <div class="display-5 text-success">@_tasks.Count(task => task.IsCompleted)</div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <a class="btn btn-primary mt-4" href="/tasks/create">Create task</a>
+}
+
+@code {
+    private IReadOnlyList<TaskModel>? _tasks;
+
+    protected override async Task OnInitializedAsync()
+    {
+        _tasks = (await Api.GetAllAsync()).Value;
+    }
+}

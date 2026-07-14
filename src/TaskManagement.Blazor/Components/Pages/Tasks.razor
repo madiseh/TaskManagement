@@ -1,0 +1,178 @@
+@page "/tasks"
+@rendermode Microsoft.AspNetCore.Components.Web.RenderMode.InteractiveServer
+@inject TaskApiClient Api
+@inject ToastService Toast
+
+<PageTitle>Tasks</PageTitle>
+
+<div class="d-flex justify-content-between align-items-center">
+    <h1>Tasks</h1>
+    <a class="btn btn-primary" href="/tasks/create">New task</a>
+</div>
+
+@if (_tasks is null)
+{
+    <Loading />
+}
+else if (_tasks.Count == 0)
+{
+    <div class="alert alert-info mt-3">
+        No tasks found.
+    </div>
+}
+else
+{
+    <div class="table-responsive mt-3">
+        <table class="table table-hover align-middle">
+            <thead>
+                <tr>
+                    <th>Title</th>
+                    <th>Due</th>
+                    <th>Priority</th>
+                    <th>Status</th>
+                    <th class="text-end">Actions</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                @foreach (var task in _tasks)
+                {
+                    <tr>
+                        <td>
+                            <a href="/tasks/@task.Id">@task.Title</a>
+                        </td>
+
+                        <td>@task.DueDate.ToString("d")</td>
+
+                        <td>
+                            <span class="badge bg-secondary">
+                                @task.Priority
+                            </span>
+                        </td>
+
+                        <td>
+                            @if (task.IsCompleted)
+                            {
+                                <span class="badge bg-success">
+                                    Completed
+                                </span>
+                            }
+                            else
+                            {
+                                <span class="badge bg-warning text-dark">
+                                    Pending
+                                </span>
+                            }
+                        </td>
+
+                        <td class="text-end text-nowrap">
+                            @if (task.IsCompleted)
+                            {
+                                <button class="btn btn-sm btn-outline-secondary"
+                                        disabled="@(_processingTaskId == task.Id)"
+                                        @onclick="() => ChangeStatusAsync(task, false)">
+                                    @if (_processingTaskId == task.Id)
+                                    {
+                                        <span class="spinner-border spinner-border-sm"></span>
+                                    }
+                                    else
+                                    {
+                                        <span>Mark pending</span>
+                                    }
+                                </button>
+                            }
+                            else
+                            {
+                                <button class="btn btn-sm btn-outline-success"
+                                        disabled="@(_processingTaskId == task.Id)"
+                                        @onclick="() => ChangeStatusAsync(task, true)">
+                                    @if (_processingTaskId == task.Id)
+                                    {
+                                        <span class="spinner-border spinner-border-sm"></span>
+                                    }
+                                    else
+                                    {
+                                        <span>Mark completed</span>
+                                    }
+                                </button>
+                            }
+
+                            <a class="btn btn-sm btn-outline-primary ms-2"
+                               href="/tasks/@task.Id/edit">
+                                Edit
+                            </a>
+
+                            <a class="btn btn-sm btn-outline-danger ms-2"
+                               href="/tasks/@task.Id/delete">
+                                Delete
+                            </a>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+}
+
+@code {
+    private IReadOnlyList<TaskModel>? _tasks;
+    private Guid? _processingTaskId;
+
+    protected override async Task OnInitializedAsync()
+    {
+        await LoadTasksAsync();
+    }
+
+    private async Task LoadTasksAsync()
+    {
+        var result = await Api.GetAllAsync();
+
+        if (result.Succeeded)
+        {
+            _tasks = result.Value ?? Array.Empty<TaskModel>();
+            return;
+        }
+
+        _tasks = Array.Empty<TaskModel>();
+        Toast.Show(result.Error ?? "Could not load tasks.", false);
+    }
+
+    private async Task ChangeStatusAsync(
+        TaskModel task,
+        bool isCompleted)
+    {
+        if (_processingTaskId is not null)
+        {
+            return;
+        }
+
+        _processingTaskId = task.Id;
+
+        try
+        {
+            var result = await Api.SetCompletedAsync(
+                task.Id,
+                isCompleted);
+
+            if (!result.Succeeded)
+            {
+                Toast.Show(
+                    result.Error ?? "Could not update task status.",
+                    false);
+
+                return;
+            }
+
+            await LoadTasksAsync();
+
+            Toast.Show(
+                isCompleted
+                    ? "Task marked as completed."
+                    : "Task marked as pending.");
+        }
+        finally
+        {
+            _processingTaskId = null;
+        }
+    }
+}

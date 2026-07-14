@@ -1,0 +1,58 @@
+@page "/tasks/{Id:guid}/edit"
+@rendermode Microsoft.AspNetCore.Components.Web.RenderMode.InteractiveServer
+@inject TaskApiClient Api
+@inject ToastService Toast
+@inject NavigationManager Navigation
+
+<PageTitle>Edit task</PageTitle>
+<h1>Edit task</h1>
+
+@if (_model is null)
+{
+    <Loading />
+}
+else
+{
+    <TaskForm Model="_model" ServerErrors="_errors" Busy="_busy" OnSubmit="SaveAsync" />
+}
+
+@code {
+    [Parameter]
+    public Guid Id { get; set; }
+
+    private TaskInputModel? _model;
+    private Dictionary<string, string[]>? _errors;
+    private bool _busy;
+
+    protected override async Task OnParametersSetAsync()
+    {
+        var task = (await Api.GetAsync(Id)).Value;
+        if (task is not null)
+        {
+            _model = new TaskInputModel
+            {
+                Title = task.Title,
+                Description = task.Description,
+                DueDate = task.DueDate,
+                Priority = task.Priority
+            };
+        }
+    }
+
+    private async Task SaveAsync()
+    {
+        _busy = true;
+        var result = await Api.UpdateAsync(Id, _model!);
+        _busy = false;
+
+        if (result.Succeeded)
+        {
+            Toast.Show("Task updated.");
+            Navigation.NavigateTo($"/tasks/{Id}");
+            return;
+        }
+
+        _errors = result.ValidationErrors;
+        Toast.Show(result.Error ?? "Could not update task.", false);
+    }
+}

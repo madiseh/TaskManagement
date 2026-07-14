@@ -1,0 +1,32 @@
+html,
+body {
+  background: #f6f8fb;
+  color: #172033;
+}
+.navbar a {
+  text-decoration: none;
+}
+.card {
+  border-radius: 1rem;
+}
+.field-validation-error {
+  color: #dc3545;
+  font-size: 0.875rem;
+}
+.toast {
+  z-index: 1100;
+}
+.table {
+  background: #fff;
+  border-radius: 0.75rem;
+  overflow: hidden;
+}
+@media (max-width: 576px) {
+  h1 {
+    font-size: 1.7rem;
+  }
+  .container {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+}

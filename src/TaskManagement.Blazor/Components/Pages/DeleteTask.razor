@@ -1,0 +1,51 @@
+@page "/tasks/{Id:guid}/delete"
+@rendermode Microsoft.AspNetCore.Components.Web.RenderMode.InteractiveServer
+@inject TaskApiClient Api
+@inject ToastService Toast
+@inject NavigationManager Navigation
+
+<PageTitle>Delete task</PageTitle>
+<h1>Delete task</h1>
+
+@if (_task is null)
+{
+    <Loading />
+}
+else
+{
+    <div class="alert alert-warning">
+        <h5>Delete “@_task.Title”?</h5>
+        <p class="mb-0">This action cannot be undone.</p>
+    </div>
+    <button class="btn btn-danger" disabled="@_busy" @onclick="DeleteAsync">
+        @(_busy ? "Deleting…" : "Delete")
+    </button>
+    <a class="btn btn-outline-secondary ms-2" href="/tasks">Cancel</a>
+}
+
+@code {
+    [Parameter]
+    public Guid Id { get; set; }
+
+    private TaskModel? _task;
+    private bool _busy;
+
+    protected override async Task OnParametersSetAsync()
+    {
+        _task = (await Api.GetAsync(Id)).Value;
+    }
+
+    private async Task DeleteAsync()
+    {
+        _busy = true;
+        if (await Api.DeleteAsync(Id))
+        {
+            Toast.Show("Task deleted.");
+            Navigation.NavigateTo("/tasks");
+            return;
+        }
+
+        _busy = false;
+        Toast.Show("Could not delete task.", false);
+    }
+}

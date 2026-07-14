@@ -1,0 +1,59 @@
+@page "/tasks/{Id:guid}"
+@rendermode Microsoft.AspNetCore.Components.Web.RenderMode.InteractiveServer
+@inject TaskApiClient Api
+@inject ToastService Toast
+
+<PageTitle>Task details</PageTitle>
+
+@if (_task is null)
+{
+    <Loading />
+}
+else
+{
+    <h1>@_task.Title</h1>
+    <div class="card shadow-sm">
+        <div class="card-body">
+            <p>@(_task.Description ?? "No description")</p>
+            <dl class="row">
+                <dt class="col-sm-3">Due date</dt>
+                <dd class="col-sm-9">@_task.DueDate.ToString("D")</dd>
+                <dt class="col-sm-3">Priority</dt>
+                <dd class="col-sm-9">@_task.Priority</dd>
+                <dt class="col-sm-3">Status</dt>
+                <dd class="col-sm-9">@(_task.IsCompleted ? "Completed" : "Pending")</dd>
+                <dt class="col-sm-3">Created</dt>
+                <dd class="col-sm-9">@_task.CreatedAt.ToLocalTime().ToString("g")</dd>
+            </dl>
+            <button class="btn btn-success" @onclick="ToggleAsync">
+                @(_task.IsCompleted ? "Mark pending" : "Mark completed")
+            </button>
+            <a class="btn btn-outline-primary ms-2" href="/tasks/@Id/edit">Edit</a>
+        </div>
+    </div>
+}
+
+@code {
+    [Parameter]
+    public Guid Id { get; set; }
+
+    private TaskModel? _task;
+
+    protected override async Task OnParametersSetAsync()
+    {
+        _task = (await Api.GetAsync(Id)).Value;
+    }
+
+    private async Task ToggleAsync()
+    {
+        var result = await Api.SetCompletedAsync(Id, !_task!.IsCompleted);
+        if (result.Succeeded)
+        {
+            _task = result.Value;
+            Toast.Show("Status updated.");
+            return;
+        }
+
+        Toast.Show(result.Error ?? "Update failed.", false);
+    }
+}

@@ -1,0 +1,15 @@
+C:\Project\TaskManagemenet\src\TaskManagement.Application\bin\Debug\net8.0\TaskManagement.Application.deps.json
+C:\Project\TaskManagemenet\src\TaskManagement.Application\bin\Debug\net8.0\TaskManagement.Application.dll
+C:\Project\TaskManagemenet\src\TaskManagement.Application\bin\Debug\net8.0\TaskManagement.Application.pdb
+C:\Project\TaskManagemenet\src\TaskManagement.Application\bin\Debug\net8.0\TaskManagement.Domain.dll
+C:\Project\TaskManagemenet\src\TaskManagement.Application\bin\Debug\net8.0\TaskManagement.Domain.pdb
+C:\Project\TaskManagemenet\src\TaskManagement.Application\obj\Debug\net8.0\TaskManagement.Application.csproj.AssemblyReference.cache
+C:\Project\TaskManagemenet\src\TaskManagement.Application\obj\Debug\net8.0\TaskManagement.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Project\TaskManagemenet\src\TaskManagement.Application\obj\Debug\net8.0\TaskManagement.Application.AssemblyInfoInputs.cache
+C:\Project\TaskManagemenet\src\TaskManagement.Application\obj\Debug\net8.0\TaskManagement.Application.AssemblyInfo.cs
+C:\Project\TaskManagemenet\src\TaskManagement.Application\obj\Debug\net8.0\TaskManagement.Application.csproj.CoreCompileInputs.cache
+C:\Project\TaskManagemenet\src\TaskManagement.Application\obj\Debug\net8.0\TaskMana.B5C26166.Up2Date
+C:\Project\TaskManagemenet\src\TaskManagement.Application\obj\Debug\net8.0\TaskManagement.Application.dll
+C:\Project\TaskManagemenet\src\TaskManagement.Application\obj\Debug\net8.0\refint\TaskManagement.Application.dll
+C:\Project\TaskManagemenet\src\TaskManagement.Application\obj\Debug\net8.0\TaskManagement.Application.pdb
+C:\Project\TaskManagemenet\src\TaskManagement.Application\obj\Debug\net8.0\ref\TaskManagement.Application.dll

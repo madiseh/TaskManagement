@@ -1,0 +1,17 @@
+@inherits LayoutComponentBase
+
+<header class="navbar navbar-dark bg-primary shadow-sm">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="/">Task Management</a>
+        <nav>
+            <a class="text-white me-3" href="/">Dashboard</a>
+            <a class="text-white" href="/tasks">Tasks</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container py-4">
+    @Body
+</main>
+
+<Toast />
